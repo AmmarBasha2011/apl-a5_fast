@@ -1,0 +1,20 @@
+{
+  "name": "a5_fast",
+  "package": "a5-fast",
+  "version": "1.0.0",
+  "title": "مكتبة a5_fast للغة APL",
+  "description": "مكتبة a5_fast للغة APL. كلمات عربية للغة APL تلف حزمة a5_fast.",
+  "entry": "a5_fast_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "a5-fast"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "a5_fast"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-a5_fast"
+}
